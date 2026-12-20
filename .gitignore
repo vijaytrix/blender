@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Blender backups & temporary files (note: primary *.blend files remain tracked)
+*.blend[0-9]*
+quit.blend
+*.crash.txt
+
+# Blender simulation / physics / render caches
+blendcache_*/
+__render__/
+renders/
+tmp/
+
+# Python (Blender scripts & add-ons)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
